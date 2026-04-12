@@ -1,0 +1,28 @@
+# === Core LangChain ===
+langchain
+langchain-core
+langchain-community
+langchain-google-genai
+langchain-text-splitters
+langgraph
+
+# === Vector Store ===
+faiss-cpu
+pypdf
+
+# === Environment ===
+python-dotenv
+streamlit
+
+# === LangServe API ===
+langserve[all]
+fastapi
+uvicorn
+sse-starlette
+
+# === Agent Tools ===
+wikipedia
+arxiv
+
+# === LangSmith (Optional - for tracing) ===
+langsmith
